@@ -5,6 +5,8 @@ Projeto de análise de dados construído sobre a base pública do marketplace br
 ## Acesse o Dashboard Interativo
 <iframe title="Análise de Dados de E-Commerce" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiZTk1YjU1ZWYtNGI4ZC00YzUxLWFmN2ItNGYyNTY1MDFmNjg3IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9" frameborder="0" allowFullScreen="true"></iframe>
 
+**=> Clique nas setas, na parte superior esquerda do Dashboard, para navegar entre as páginas do Dashboard Interativo** 
+
 ---
 
 ## 🎯 Problema de Negócio

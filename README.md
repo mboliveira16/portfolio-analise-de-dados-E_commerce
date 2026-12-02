@@ -2,6 +2,9 @@
 
 Projeto de análise de dados construído sobre a base pública do marketplace brasileiro **Olist** (período de **setembro de 2016 a outubro de 2018**). O objetivo é transformar dados operacionais brutos em um modelo dimensional confiável e em um dashboard executivo no **Power BI** capaz de orientar decisões de receita, sortimento, logística, pagamentos e experiência do cliente.
 
+## Acesse o Dashboard Interativo
+<iframe title="Análise de Dados de E-Commerce" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiZTk1YjU1ZWYtNGI4ZC00YzUxLWFmN2ItNGYyNTY1MDFmNjg3IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9" frameborder="0" allowFullScreen="true"></iframe>
+
 ---
 
 ## 🎯 Problema de Negócio

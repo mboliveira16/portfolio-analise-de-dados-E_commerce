@@ -4,19 +4,19 @@ Projeto de análise de dados construído sobre a base pública do marketplace br
 
 ## Dashboard – Visão Geral
 
-![Visão Executiva e Receita](Visão Executiva e Receita.png)
+![Visão Executiva e Receita](Visão_Executiva_Receita.png)
 
 ## Produtos e Vendedores
 
-![Produtos e Vendedores](Produtos e Vendedores.png)
+![Produtos e Vendedores](Produtos_Vendedores.png)
 
 ## Logística e Entregas
 
-![Logística e Entregas](Logística e Entregas.png)
+![Logística e Entregas](Logística_Entregas.png)
 
 ## Pagamentos e Satisfação do Cliente
 
-![Pagamentos e Satisfação do Cliente](Pagamentos e Satisfação do Cliente.png)
+![Pagamentos e Satisfação do Cliente](Pagamentos_Satisfação_Cliente.png)
 
 ## 🎯 Problema de Negócio
 
